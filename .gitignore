@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 训练产物（每局自动写入，不入库；需要版本化请手动 git add -f）
+*.npz
+
+# macOS
+.DS_Store
